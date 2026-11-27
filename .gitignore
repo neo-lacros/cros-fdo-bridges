@@ -1,0 +1,15 @@
+# Build outputs
+/cros-fdo-bridged
+/cros-fdo-bridge-disks
+/cros-fdo-bridge-power
+/cros-fdo-bridge-shill
+*.o
+*.o.tmp
+*.a
+*.so
+*.so.*
+build/
+out/
+# Python
+__pycache__/
+*.py[cod]

@@ -1,0 +1,4 @@
+[D-BUS Service]
+Name=org.freedesktop.NetworkManager
+Exec=/usr/bin/cros-fdo-bridge-shill
+User=root

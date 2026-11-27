@@ -1,0 +1,14 @@
+[Unit]
+Description=ChromeOS-to-FreeDesktop NetworkManager bridge
+After=dbus.socket
+Requires=dbus.socket
+
+[Service]
+Type=dbus
+BusName=org.freedesktop.NetworkManager
+ExecStart=/usr/bin/cros-fdo-bridge-shill
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

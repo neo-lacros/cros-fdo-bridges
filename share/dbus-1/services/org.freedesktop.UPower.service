@@ -1,0 +1,4 @@
+[D-BUS Service]
+Name=org.freedesktop.UPower
+Exec=/usr/bin/cros-fdo-bridge-power
+User=root

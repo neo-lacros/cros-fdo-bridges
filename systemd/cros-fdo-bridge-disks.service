@@ -1,0 +1,14 @@
+[Unit]
+Description=ChromeOS-to-FreeDesktop UDisks2 bridge
+After=dbus.socket
+Requires=dbus.socket
+
+[Service]
+Type=dbus
+BusName=org.freedesktop.UDisks2
+ExecStart=/usr/bin/cros-fdo-bridge-disks
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

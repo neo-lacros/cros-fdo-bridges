@@ -1,0 +1,14 @@
+[Unit]
+Description=ChromeOS-to-FreeDesktop UPower bridge
+After=dbus.socket
+Requires=dbus.socket
+
+[Service]
+Type=dbus
+BusName=org.freedesktop.UPower
+ExecStart=/usr/bin/cros-fdo-bridge-power
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
